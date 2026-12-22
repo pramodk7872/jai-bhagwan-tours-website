@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Jai Bhagwan Tours & Transport - safe and comfortable travel and transport services.">
+    <title>जय भगवान Tours & Transport</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-top">
+           <div class="brand-title">
+    <img src="images/logo.png.png" alt="Jai Bhagwan Logo">
+    <h3 data-en="Jai Bhagwan Tours & Transport"
+        data-mr="जय भगवान टूर्स अँड ट्रान्सपोर्ट">
+        Jai Bhagwan Tours & Transport
+    </h3>
+</div>
+            <div class="language-switch">
+    <button type="button" id="languageToggle" onclick="toggleLanguage()">
+        मराठी
+    </button>
+</div>
+<div class="admin-login header-admin">
+    <button type="button" id="showAdminLogin">
+        Admin Login
+    </button>
+
+    <div id="adminLoginForm" style="display:none;">
+        <input type="email" id="adminEmail" placeholder="Admin Email">
+        <input type="password" id="adminPassword" placeholder="Admin Password">
+
+        <button type="button" id="adminLoginBtn">Login</button>
+        <button type="button" id="adminLogoutBtn" style="display:none;">Logout</button>
+
+        <p id="adminStatus"></p>
+    </div>
+</div>
+
+</div>
+</div>
+
+        </div>
+
+        <nav aria-label="Main navigation">
+            <a href="#home" data-en="Home" data-mr="मुख्यपृष्ठ">Home</a>
+            <a href="#about" data-en="About Us" data-mr="आमच्याबद्दल">About Us</a>
+            <a href="#services" data-en="Services" data-mr="सेवा">Services</a>
+            <a href="#vehicles" data-en="Vehicles" data-mr="वाहने">Vehicles</a>
+            <a href="#reviews" data-en="Reviews" data-mr="अभिप्राय">Reviews</a>
+            <a href="#booking" data-en="Booking" data-mr="बुकिंग">Booking</a>
+            <a href="#contact" data-en="Contact" data-mr="संपर्क">Contact</a>
+        </nav>
+    </header>
+
+    <div id="adminDashboard" style="display:none;">
+        <button type="button" id="closeDashboard" class="close-dashboard">
+    ×
+</button>
+
+    <h2 data-en="Admin Dashboard" data-mr="ॲडमिन डॅशबोर्ड">
+        Admin Dashboard
+    </h2>
+
+    <div class="dashboard-stats">
+        <div class="stat-box">
+            <h3 data-en="Total Bookings" data-mr="एकूण बुकिंग">
+                Total Bookings
+            </h3>
+            <p id="totalBookings">0</p>
+        </div>
+
+        <div class="stat-box">
+            <h3 data-en="Pending Bookings" data-mr="प्रलंबित बुकिंग">
+                Pending Bookings
+            </h3>
+            <p id="pendingBookings">0</p>
+        </div>
+
+        <div class="stat-box">
+            <h3 data-en="Confirmed Bookings" data-mr="कन्फर्म बुकिंग">
+                Confirmed Bookings
+            </h3>
+            <p id="confirmedBookings">0</p>
+        </div>
+    </div>
+
+    <h3 data-en="All Bookings" data-mr="सर्व बुकिंग">
+        All Bookings
+    </h3>
+
+    <div id="bookingList">
+        Loading Bookings...
+    </div>
+
+</div>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <img src="images/vj.png" alt="Jai Bhagwan Logo" class="footer-logo">
+                <h1 data-en="Jai Bhagwan Tours & Transport" data-mr="जय भगवान टूर्स अँड ट्रान्सपोर्ट">
+                    Jai Bhagwan Tours & Transport
+                </h1>
+                <h2 data-en="Explore More. Travel Better." data-mr="अधिक फिरा, उत्तम प्रवास करा!">
+                    Explore More. Travel Better.
+                </h2>
+                <p data-en="Your Journey, Our Responsibility. Safe, Comfortable and Affordable Travel Services."
+                   data-mr="तुमचा प्रवास, आमची जबाबदारी. सुरक्षित, आरामदायी आणि किफायतशीर प्रवास सेवा.">
+                    Your Journey, Our Responsibility. Safe, Comfortable and Affordable Travel Services.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#booking" class="btn"
+                       data-en="Book Your Ride" data-mr="तुमची गाडी बुक करा">Book Your Ride</a>
+                    <a href="#vehicles" class="btn btn-outline"
+                       data-en="Explore Vehicles" data-mr="वाहने पाहा">Explore Vehicles</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="section services-section">
+            <h2 data-en="Our Services" data-mr="आमच्या सेवा">Our Services</h2>
+            <p class="section-intro"
+               data-en="Travel and Transport Services You Can Trust"
+               data-mr="विश्वासार्ह प्रवास आणि वाहतूक सेवा">
+                Travel and Transport Services You Can Trust
+            </p>
+
+            <div class="service-container">
+                <article class="service-box">
+                    <h3 data-en="🚗 Car Rental" data-mr="🚗 कार भाड्याने">🚗 Car Rental</h3>
+                    <p data-en="Comfortable cars for family trips and personal travel."
+                       data-mr="कौटुंबिक सहली आणि वैयक्तिक प्रवासासाठी आरामदायी कार.">
+                        Comfortable cars for family trips and personal travel.
+                    </p>
+                </article>
+
+                <article class="service-box">
+                    <h3 data-en="🚙 Outstation Trips" data-mr="🚙 लांब पल्ल्याचा प्रवास">🚙 Outstation Trips</h3>
+                    <p data-en="Safe and affordable travel for long-distance journeys."
+                       data-mr="लांब पल्ल्याच्या प्रवासासाठी सुरक्षित आणि किफायतशीर सेवा.">
+                        Safe and affordable travel for long-distance journeys.
+                    </p>
+                </article>
+
+                <article class="service-box">
+                    <h3 data-en="🚌 Group Travel" data-mr="🚌 ग्रुप प्रवास">🚌 Group Travel</h3>
+                    <p data-en="Spacious vehicles for family functions and group tours."
+                       data-mr="कौटुंबिक कार्यक्रम आणि ग्रुप टूरसाठी प्रशस्त वाहने.">
+                        Spacious vehicles for family functions and group tours.
+                    </p>
+                </article>
+
+                <article class="service-box">
+                    <h3 data-en="🚛 Transport Service" data-mr="🚛 वाहतूक सेवा">🚛 Transport Service</h3>
+                    <p data-en="Reliable 4-wheeler and 6-wheeler transport services."
+                       data-mr="विश्वासार्ह ४-चाकी आणि ६-चाकी वाहतूक सेवा.">
+                        Reliable 4-wheeler and 6-wheeler transport services.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section id="vehicles" class="section vehicles-section">
+            <h2 data-en="Our Vehicles" data-mr="आमची वाहने">Our Vehicles</h2>
+            <p class="section-intro"
+               data-en="Choose Your Vehicle for a Comfortable Journey"
+               data-mr="आरामदायी प्रवासासाठी तुमचे वाहन निवडा">
+                Choose Your Vehicle for a Comfortable Journey
+            </p>
+
+            <div class="vehicle-container">
+                <article class="vehicle-box">
+                    <img src="images/swift.jpg.png" alt="Swift car">
+                    <h3>Swift</h3>
+                    <p data-en="Comfortable Swift for trips." data-mr="प्रवासासाठी आरामदायी स्विफ्ट कार.">Comfortable Swift for trips.</p>
+                </article>
+
+                <article class="vehicle-box">
+                    <img src="images/scorpio.jpg.png" alt="Scorpio vehicle">
+                    <h3>Scorpio</h3>
+                    <p data-en="Spacious Scorpio for family trips." data-mr="कौटुंबिक सहलींसाठी प्रशस्त स्कॉर्पिओ.">Spacious Scorpio for family trips.</p>
+                </article>
+
+                <article class="vehicle-box">
+                    <img src="images/car.png.png" alt="Car">
+                    <h3 data-en="Car" data-mr="कार">Car</h3>
+                    <p data-en="Comfortable car booking." data-mr="आरामदायी कार बुकिंगची सुविधा.">Comfortable car booking.</p>
+                </article>
+
+                <article class="vehicle-box">
+                    <img src="images/tempo.jpg.png" alt="Tempo Traveller">
+                    <h3>Tempo Traveller</h3>
+                    <p data-en="Perfect for group travel." data-mr="ग्रुप प्रवासासाठी उत्तम पर्याय.">Perfect for group travel.</p>
+                </article>
+
+                <article class="vehicle-box">
+                    <img src="images/6wheelar.jpg.png" alt="6 wheeler truck">
+                    <h3 data-en="6 Wheeler" data-mr="६ चाकी वाहन">6 Wheeler</h3>
+                    <p data-en="Spacious vehicle for transport." data-mr="मालवाहतुकीसाठी प्रशस्त वाहन.">Spacious for Transport.</p>
+                </article>
+
+                <article class="vehicle-box">
+                    <img src="images/4wheelar.jpg.png" alt="4 wheeler vehicle">
+                    <h3 data-en="4 Wheeler" data-mr="४ चाकी वाहन">4 Wheeler</h3>
+                    <p data-en="Reliable vehicle for transport." data-mr="मालवाहतुकीसाठी विश्वासार्ह वाहन.">Spacious for Transport.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="about" class="section about-section">
+            <h2 data-en="About Us" data-mr="आमच्याबद्दल">About Us</h2>
+            <div class="about-content">
+                <h3 data-en="Jai Bhagwan Tours & Transport" data-mr="जय भगवान टूर्स अँड ट्रान्सपोर्ट">
+                    जय भगवान Tours & Transport
+                </h3>
+                <p data-en="We provide safe, reliable and comfortable travel and transport services at affordable prices."
+                   data-mr="आम्ही परवडणाऱ्या दरात सुरक्षित, विश्वासार्ह आणि आरामदायी प्रवास व वाहतूक सेवा देतो.">
+                    We provide safe, reliable and comfortable travel and transport services at affordable prices.
+                </p>
+                <p data-en="Our services are available in Beed, Ahilyanagar, Chhatrapati Sambhajinagar, Jalna and nearby areas."
+                   data-mr="आमच्या सेवा बीड, अहिल्यानगर, छत्रपती संभाजीनगर, जालना आणि आसपासच्या परिसरात उपलब्ध आहेत.">
+                    Our services are available in Beed, Ahilyanagar, Chhatrapati Sambhajinagar, Jalna and nearby areas.
+                </p>
+                <p data-en="Customer satisfaction and safety are our priority."
+                   data-mr="ग्राहकांचे समाधान आणि सुरक्षितता हे आमचे प्राधान्य आहे.">
+                    Customer satisfaction and safety are our priority.
+                </p>
+            </div>
+        </section>
+
+        <section id="booking" class="section booking-section">
+            <h2 data-en="Book Your Trip" data-mr="तुमचा प्रवास बुक करा">Book Your Trip</h2>
+
+            <form id="bookingForm">
+                <input type="text" id="name" autocomplete="name" required
+                       placeholder="Your Full Name"
+                       data-en-placeholder="Your Full Name" data-mr-placeholder="तुमचे पूर्ण नाव">
+
+                <input type="tel" id="phone" autocomplete="tel" inputmode="tel" required
+                       placeholder="Mobile Number"
+                       data-en-placeholder="Mobile Number" data-mr-placeholder="मोबाईल नंबर">
+
+                <input type="text" id="pickup" required
+                       placeholder="Pickup Location"
+                       data-en-placeholder="Pickup Location" data-mr-placeholder="पिकअप ठिकाण">
+
+                <input type="text" id="destination" required
+                       placeholder="Destination"
+                       data-en-placeholder="Destination" data-mr-placeholder="जाण्याचे ठिकाण">
+
+                <label for="date" class="date-label"
+                       data-en="Travel Date" data-mr="प्रवासाची तारीख">Travel Date</label>
+                <input type="date" id="date" required>
+
+                <input type="number" id="people" min="1" required
+                       placeholder="Number of Passengers"
+                       data-en-placeholder="Number of Passengers" data-mr-placeholder="प्रवाशांची संख्या">
+
+                <select id="vehicle" required>
+                    <option value="" data-en="Select Vehicle" data-mr="वाहन निवडा">Select Vehicle</option>
+                    <option value="Car" data-en="Car" data-mr="कार">Car</option>
+                    <option value="Swift dezire" data-en="Swift Dzire" data-mr="स्विफ्ट डिझायर">Swift dezire</option>
+                    <option value="Pick-up" data-en="Pick-up" data-mr="पिकअप">pick-up</option>
+                    <option value="Cruiser" data-en="Cruiser" data-mr="क्रुझर">Cruser</option>
+                    <option value="Eicher" data-en="Eicher" data-mr="आयशर">Eicher</option>
+                    <option value="6 Wheeler" data-en="6 Wheeler" data-mr="६ चाकी वाहन">6Wheelar</option>
+                    <option value="4 Wheeler" data-en="4 Wheeler" data-mr="४ चाकी वाहन">4Wheelar</option>
+                    <option value="Bolero" data-en="Bolero" data-mr="बोलेरो">Bollero</option>
+                    <option value="Scorpio" data-en="Scorpio" data-mr="स्कॉर्पिओ">Scorpio</option>
+                    <option value="Mini Pick-up" data-en="Mini Pick-up" data-mr="मिनी पिकअप">mini pick-up</option>
+                    <option value="Tempo Traveller" data-en="Tempo Traveller" data-mr="टेम्पो ट्रॅव्हलर">Tempo Traveller</option>
+                </select>
+
+                <button type="submit" class="btn submit-btn"
+                        data-en="Submit Booking on WhatsApp" data-mr="व्हॉट्सॲपवर बुकिंग पाठवा">
+                    Submit Booking on WhatsApp
+                </button>
+            </form>
+        </section>
+
+       
+<section id="reviews" class="section reviews-section">
+
+    <h2 data-en="Customer Reviews" data-mr="ग्राहकांचे अभिप्राय">
+        Customer Reviews
+    </h2>
+
+    <p>Share your experience with us!</p>
+
+    <div class="feedback-form">
+        <input type="text" id="reviewName" placeholder="Your Name" maxlength="50" required>
+
+        <label>Give Rating:</label>
+        <div class="star-rating" id="starRating">
+            <span data-rating="1">★</span>
+            <span data-rating="2">★</span>
+            <span data-rating="3">★</span>
+            <span data-rating="4">★</span>
+            <span data-rating="5">★</span>
+        </div>
+
+        <textarea id="reviewMessage" placeholder="Write your feedback..." maxlength="500" required></textarea>
+
+        <button type="button" id="submitReview">Submit Review</button>
+    </div>
+
+
+    <div id="adminLoginForm" style="display:none;">
+        <input type="email" id="adminEmail" placeholder="Admin Email">
+        <input type="password" id="adminPassword" placeholder="Admin Password">
+
+        <button type="button" id="adminLoginBtn">Login</button>
+        <button type="button" id="adminLogoutBtn" style="display:none;">Logout</button>
+        <p id="adminStatus"></p>
+    </div>
+</div>
+
+    <button type="button" id="toggleReviews">
+    View Customer Reviews
+</button>
+
+<div id="reviewsDisplay" style="display: none;">
+
+    <h3>All Customer Reviews</h3>
+
+    <div id="reviewList" class="review-container">
+        Loading reviews...
+    </div>
+
+</div>s
+
+</section>
+<section id="destinations" class="section destinations-section">
+
+    <h2 data-en="Popular Destinations"
+        data-mr="प्रसिद्ध पर्यटन स्थळे">
+        Popular Destinations
+    </h2>
+
+    <p data-en="Explore beautiful destinations with Jai Bhagwan Tours & Transport."
+       data-mr="जय भगवान टूर्स अँड ट्रान्सपोर्टसोबत सुंदर ठिकाणांना भेट द्या.">
+       Explore beautiful destinations with Jai Bhagwan Tours & Transport.
+    </p>
+
+    <div class="destination-container">
+
+        <div class="destination-card">
+            <img src="https://images.unsplash.com/photo-1477587458883-47145ed94245"
+     alt="Rajasthan"loading="lazy">
+            <h3 data-en="Rajasthan" data-mr="राजस्थान">Rajasthan</h3>
+            <p data-en="Explore the royal beauty of Rajasthan."
+               data-mr="राजस्थानचे ऐतिहासिक सौंदर्य अनुभव घ्या.">Explore the royal beauty of Rajasthan.</p>
+        </div>
+
+        <div class="destination-card">
+            <img src="https://images.unsplash.com/photo-1662376391333-4a0a386782dd?auto=format&fit=crop&w=600" alt="Vrindavan"loading="lazy">
+            <h3 data-en="Vrindavan" data-mr="वृंदावन">Vrindavan</h3>
+            <p data-en="Visit the holy land of Lord Krishna."
+               data-mr="भगवान श्रीकृष्णाच्या पवित्र भूमीला भेट द्या.">Visit the holy land of Lord Krishna.</p>
+        </div>
+
+        <div class="destination-card">
+            <img src="https://static2.tripoto.com/media/filter/nl/img/2009284/TripDocument/1714503105_1714503103306.jpg"
+     alt="Khatu Shyam Baba"loading="lazy">
+            <h3 data-en="Khatu Shyam" data-mr="खाटू श्याम">Khatu Shyam</h3>
+            <p data-en="Experience the blessings of Khatu Shyam Ji."
+               data-mr="खाटू श्यामजींचे दर्शन घ्या.">Experience the blessings of Khatu Shyam Ji.</p>
+        </div>
+
+      <div class="destination-card extra-destination">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/%22Aerial_view_of_Somnath_temple_02%2C_Prabhas_Patan_Gujarat.jpg/1280px-%22Aerial_view_of_Somnath_temple_02%2C_Prabhas_Patan_Gujarat.jpg"
+            alt="Somnath Temple"loading="lazy">
+            <h3 data-en="Gujarat" data-mr="गुजरात">Gujarat</h3>
+            <p data-en="Discover the culture and beauty of Gujarat."
+               data-mr="गुजरातची संस्कृती आणि सौंदर्य अनुभवा.">Discover the culture and beauty of Gujarat.</p>
+        </div>
+
+        <div class="destination-card extra-destination">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/JaisalmerFort.jpg?width=600" alt="Jaisalmer Fort"loading="lazy">
+            <h3 data-en="Jaisalmer" data-mr="जैसलमेर">Jaisalmer</h3>
+            <p data-en="Explore the golden city and desert."
+               data-mr="सुवर्णनगरी आणि वाळवंटाचा आनंद घ्या.">Explore the golden city and desert.</p>
+        </div>
+
+        <div class="destination-card extra-destination">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Mahakaleshwar%20Temple%2C%20Ujjain.jpg?width=600" alt="Mahakaleshwar Temple"loading="lazy">
+            <h3 data-en="Ujjain" data-mr="उज्जैन">Ujjain</h3>
+            <p data-en="Visit the sacred Mahakaleshwar Jyotirlinga."
+               data-mr="पवित्र महाकालेश्वर ज्योतिर्लिंगाचे दर्शन घ्या.">Visit the sacred Mahakaleshwar Jyotirlinga.</p>
+        </div>
+
+       <div class="destination-card extra-destination">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Omkareshwar%20Temple.jpg?width=600" alt="Omkareshwar Temple"loading="lazy">
+            <h3 data-en="Omkareshwar" data-mr="ओंकारेश्वर">Omkareshwar</h3>
+            <p data-en="Explore the holy Omkareshwar temple."
+               data-mr="पवित्र ओंकारेश्वर मंदिराचे दर्शन घ्या.">Explore the holy Omkareshwar temple.</p>
+        </div>
+
+        <div class="destination-card extra-destination">
+           <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Goa%20beaches.jpg?width=600" alt="Goa Beach"loading="lazy">
+            <h3 data-en="Goa" data-mr="गोवा">Goa</h3>
+            <p data-en="Enjoy beautiful beaches and nature."
+               data-mr="सुंदर समुद्रकिनारे आणि निसर्गाचा आनंद घ्या.">Enjoy beautiful beaches and nature.</p>
+        </div>
+
+          <div class="destination-card extra-destination">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/TirupatiBalaji.jpg?width=600" alt="Tirupati Balaji"loading="lazy">
+            <h3 data-en="Tirupati Balaji" data-mr="तिरुपती बालाजी">Tirupati Balaji</h3>
+            <p data-en="Visit the famous Balaji temple."
+               data-mr="प्रसिद्ध बालाजी मंदिराचे दर्शन घ्या.">Visit the famous Balaji temple.</p>
+        </div>
+
+       <div class="destination-card extra-destination">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Trimbakeshwar%20temple.jpg?width=600" alt="Trimbakeshwar Temple"loading="lazy">
+            <h3 data-en="Trimbakeshwar" data-mr="त्र्यंबकेश्वर">Trimbakeshwar</h3>
+            <p data-en="Visit the sacred Jyotirlinga temple."
+               data-mr="पवित्र ज्योतिर्लिंगाचे दर्शन घ्या.">Visit the sacred Jyotirlinga temple.</p>
+        </div>
+
+       <div class="destination-card extra-destination">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ganapatipule%20temple.JPG?width=600" alt="Ganpatipule Temple"loading="lazy">
+            <h3 data-en="Ganpatipule" data-mr="गणपतीपुळे">Ganpatipule</h3>
+            <p data-en="Enjoy the beach and Ganpati temple."
+               data-mr="समुद्रकिनारा आणि गणपती मंदिराचे दर्शन घ्या.">Enjoy the beach and Ganpati temple.</p>
+        </div>
+
+       <div class="destination-card extra-destination">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Idol%20of%20sai%20baba.jpg?width=600" alt="Sai Baba"loading="lazy">
+            <h3 data-en="Shirdi" data-mr="शिर्डी">Shirdi</h3>
+            <p data-en="Visit Sai Baba's holy temple."
+               data-mr="साईबाबांच्या पवित्र मंदिराचे दर्शन घ्या.">Visit Sai Baba's holy temple.</p>
+        </div>
+
+    </div>
+    <button id="viewMoreBtn"
+        data-en="View More Destinations"
+        data-mr="आणखी ठिकाणे पहा">
+    View More Destinations
+</button>
+</section>
+
+        <section id="contact" class="section contact-section">
+            <h2 data-en="Contact Us" data-mr="आमच्याशी संपर्क साधा">Contact Us</h2>
+            <h3 data-en="Jai Bhagwan Tours & Transport" data-mr="जय भगवान टूर्स अँड ट्रान्सपोर्ट">
+                जय भगवान Tours & Transport
+            </h3>
+            <p data-en="We provide safe and comfortable travel services."
+               data-mr="आम्ही सुरक्षित आणि आरामदायी प्रवास सेवा देतो.">
+                We provide safe and comfortable travel services.
+            </p>
+            <p>
+                <strong data-en="Service Areas:" data-mr="सेवा क्षेत्र:">Service Areas:</strong>
+                <span data-en="Beed, Ahilyanagar, Chhatrapati Sambhajinagar, Jalna and nearby areas."
+                      data-mr="बीड, अहिल्यानगर, छत्रपती संभाजीनगर, जालना आणि आसपासचा परिसर.">
+                    Beed, Ahilyanagar, Chhatrapati Sambhajinagar, Jalna and nearby areas.
+                </span>
+            </p>
+            <p>
+                <strong data-en="Booking:" data-mr="बुकिंग:">Booking:</strong>
+                <span data-en="WhatsApp and Online Booking" data-mr="व्हॉट्सॲप आणि ऑनलाइन बुकिंग">
+                    WhatsApp & Online Booking
+                </span>
+            </p>
+            <a href="https://wa.me/917387504006" class="btn whatsapp-btn" target="_blank" rel="noopener"
+               data-en="Contact on WhatsApp" data-mr="व्हॉट्सॲपवर संपर्क करा">
+                Contact on WhatsApp
+            </a>
+            <div class="owner-details">
+                <div class="map-container">
+    <h3>Our Location</h3>
+
+    <p>
+        Chaklamba, Tal. Georai,
+        Dist. Beed, Maharashtra - 431130
+    </p>
+
+    <iframe
+        src="https://maps.google.com/maps?q=Chaklamba%2C%20Georai%2C%20Beed%2C%20Maharashtra%20431130&t=&z=14&ie=UTF8&iwloc=&output=embed"
+        width="100%"
+        height="300"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy">
+    </iframe>
+</div>
+    <h3>Owner Details</h3>
+    <p><strong>Owner Name:</strong> Vishal Jaybhaye</p>
+    <p><strong>Mobile No:</strong>
+        <a href="tel:9395945050">9395945050</a>
+    </p>
+</div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <h2 data-en="Jai Bhagwan Tours & Transport" data-mr="जय भगवान टूर्स अँड ट्रान्सपोर्ट">
+            जय भगवान Tours & Transport
+        </h2>
+        <p data-en="Your Journey, Our Responsibility." data-mr="तुमचा प्रवास, आमची जबाबदारी.">
+            Your Journey, Our Responsibility.
+        </p>
+
+        <div class="footer-links">
+            <a href="#home" data-en="Home" data-mr="मुख्यपृष्ठ">Home</a>
+            <a href="#about" data-en="About" data-mr="आमच्याबद्दल">About</a>
+            <a href="#services" data-en="Services" data-mr="सेवा">Services</a>
+            <a href="#vehicles" data-en="Vehicles" data-mr="वाहने">Vehicles</a>
+            <a href="#booking" data-en="Booking" data-mr="बुकिंग">Booking</a>
+            <a href="#contact" data-en="Contact" data-mr="संपर्क">Contact</a>
+        </div>
+
+        <p>
+            <span data-en="Service Areas:" data-mr="सेवा क्षेत्र:">Service Areas:</span>
+            <span data-en="Beed | Ahilyanagar | Sambhajinagar | Jalna"
+                  data-mr="बीड | अहिल्यानगर | संभाजीनगर | जालना">
+                Beed | Ahilyanagar | Sambhajinagar | Jalna
+            </span>
+        </p>
+        <p class="copyright"
+           data-en="© 2026 Jai Bhagwan Tours & Transport. All Rights Reserved."
+           data-mr="© २०२६ जय भगवान टूर्स अँड ट्रान्सपोर्ट. सर्व हक्क राखीव.">
+            © 2026 Jai Bhagwan Tours & Transport. All Rights Reserved.
+        </p>
+    </footer>
+
+    <a href="https://wa.me/917387504006" class="whatsapp-float" target="_blank" rel="noopener"
+       data-en="WhatsApp" data-mr="व्हॉट्सॲप">WhatsApp</a>
+
+
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+
+ <script src="script.js"></script>
+
+ <!-- Website Loading Screen -->
+<div id="loadingScreen">
+    <img src="images/logo.png.png" alt="Jai Bhagwan Logo">
+
+    <h2>Jai Bhagwan Tours & Transport</h2>
+
+    <div class="loader"></div>
+
+    <p>Loading... Please Wait</p>
+</div>
+
+</body>
+</html>
