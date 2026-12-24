@@ -1365,3 +1365,6 @@ background: #f1f1f1;
     font-size: 21px;
     cursor: pointer;
 }
+img {
+    content-visibility: auto;
+}
